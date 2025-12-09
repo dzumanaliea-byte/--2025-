@@ -1,0 +1,9 @@
+body{font-family:Arial;background:#f5f6fa;margin:0;}
+.site-header{background:#0b6efd;padding:20px;color:white;}
+nav a{margin-right:20px;color:white;text-decoration:none;}
+.container{max-width:900px;margin:auto;padding:20px;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
+.card,.editor-block{background:white;padding:12px;border-radius:8px;border:1px solid #e1e1e1;}
+.t td{padding:10px;border-bottom:1px solid #eaeaea;}
+input,select{width:100%;padding:8px;margin:6px 0;}
+.save-btn{padding:14px 20px;font-size:16px;background:#28a745;color:white;border-radius:8px;cursor:pointer;border:none;}
